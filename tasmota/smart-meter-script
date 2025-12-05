@@ -1,0 +1,22 @@
+>D
+>B
+TelePeriod 10
+=>sensor53 r
+>M 1
+; Device: eBZ DD3 2R06 ODZ1
+; protocol is D0 OBIS ASCII
+; 9600@7E1 for OP-type devices, 9600@8N1 for SM-type devices
++1,3,o,0,9600,grid,1
+1,1-0:1.8.0*255(@0.001,Energie Bezung,Wh,1_8_0,8
+1,1-0:1.8.1*255(@0.001,Energie Bezung T1,Wh,1_8_1,8
+1,1-0:1.8.2*255(@0.001,Energie Bezung T2,Wh,1_8_2,8
+1,1-0:2.8.0*255(@0.001,Energie Export,Wh,2_8_0,8
+1,1-0:16.7.0*255(@1,Leistung,W,power,18
+1,1-0:36.7.0*255(@1,Leistung L1,W,power_L1,18
+1,1-0:56.7.0*255(@1,Leistung L2,W,power_L2,18
+1,1-0:76.7.0*255(@1,Leistung L3,W,power_L3,18
+1,1-0:32.7.0*255(@1,Spannung L1,V,32_7_0,1
+1,1-0:52.7.0*255(@1,Spannung L2,V,52_7_0,1
+1,1-0:72.7.0*255(@1,Spannung L3,V,72_7_0,1
+1,1-0:96.1.0*255(@#),Identifikation,,96_1_0,0
+#
